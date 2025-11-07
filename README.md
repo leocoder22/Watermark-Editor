@@ -17,7 +17,7 @@ A simple Python desktop program built using Tkinter that allows users to upload 
 ## How to Run
 
 ### Step 1: Get the Program File
-1. Open this repository and find the file named `Watermark-Generator.py`.  
+1. Open this repository and find the file named `WaterMark-Generator.py`.  
 2. Click on the file.  
 3. On the top-right of the code area, click **Raw**.  
 4. Right-click the page → select **Save As…** → save it to your Desktop (or any folder you prefer).  
@@ -33,5 +33,5 @@ cd Desktop
 ```
 Then type:
 ```bash
-python Watermark-Generator.py
+python WaterMark-Generator.py
 ```
