@@ -31,6 +31,7 @@ In the Command Prompt, type:
 ```bash
 cd Desktop
 ```
+Then type:
 ```bash
 python Watermark-Generator.py
 ```
